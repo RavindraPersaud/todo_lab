@@ -1,9 +1,12 @@
+from django.conf import settings
 from django.db import models
 
 
 # Todo model: Django turns this class into the table "tasks_todo" in PostgreSQL.
 # An auto-incrementing primary key called "id" is added automatically.
 class Todo(models.Model):
+    owner = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
+
     # Required title, stored as VARCHAR(150). Django enforces the 150 character limit.
     title = models.CharField(max_length=150)
 
