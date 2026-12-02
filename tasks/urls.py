@@ -5,7 +5,7 @@ from . import views
 app_name = "tasks"
 
 urlpatterns = [
-    # /tasks/            -> list of all tasks
+    # /tasks/            -> list of the current user's tasks
     path("", views.task_list, name="task_list"),
     # /tasks/3/          -> one task; <int:pk> passes the id to the view
     path("<int:pk>/", views.task_detail, name="task_detail"),

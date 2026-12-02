@@ -1,8 +1,7 @@
 {% extends "tasks/base.html" %}
-{# Task list page: shows every task with its status and action links. #}
-{% block title %}All tasks{% endblock %}
+{% block title %}My tasks{% endblock %}
 {% block content %}
-<h1>All tasks</h1>
+<h1>My tasks</h1>
 <ul>
   {% for task in tasks %}
     <li>
